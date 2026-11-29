@@ -1,0 +1,24 @@
+# Public accounting events for the "flagged_later" group, checked against the sources listed (opened unless marked
+# "search result"). Allegations are allegations unless an outcome says otherwise. Used only to label the backtest,
+# never shown to the model.
+SMCI:
+  - {date: "2024-08-27", type: short_seller_report, by: Hindenburg Research, description: "Alleged accounting manipulation, related-party dealings and export-control issues.", outcome: "Special committee found no evidence of fraud and no restatement (2024-12-02); delinquent filings made 2025-02-25.", sources: ["https://ir.supermicro.com/news/news-details/2024/Supermicro-Announces-Completion-of-Review-by-Independent-Special-Committee/default.aspx"]}
+  - {date: "2024-10-30", type: auditor_resignation, by: Ernst & Young, description: "EY resigned as auditor, citing concerns about governance and transparency.", outcome: "BDO appointed; see above.", sources: ["https://fortune.com/2025/02/25/super-micro-computer-stock-reports-nvidia-ey-financial/"]}
+CVNA:
+  - {date: "2025-01-02", type: short_seller_report, by: Hindenburg Research, description: "Alleged undisclosed related-party dealings with DriveTime and loan extensions that flatter credit quality.", outcome: "Company called the report misleading; no SEC action or restatement found.", sources: ["https://fortune.com/2025/01/02/hindenburg-shorts-carvana-grift-for-the-ages/"]}
+PLUG:
+  - {date: "2021-03-16", type: restatement, by: company, description: "Non-reliance on prior financial statements; FY2018-2019 restated in the FY2020 10-K.", outcome: "SEC order 2023-08-30, $1.25M penalty.", sources: ["https://www.sec.gov/enforce/34-98243-s"]}
+XYZ:
+  - {date: "2023-03-23", type: short_seller_report, by: Hindenburg Research, description: "Alleged inflated user metrics and lax compliance at Cash App.", outcome: "SEC closed its inquiry in March 2026 without enforcement; not an accounting restatement.", sources: ["https://www.cnbc.com/2023/03/23/block-hindenburg-fraud.html", "https://www.paymentsdive.com/news/block-inches-closer-to-doj-settlement/820194/"]}
+ELF:
+  - {date: "2024-11-20", type: short_seller_report, by: Muddy Waters Research, description: "Alleged revenue overstated by $135M-$190M and inflated inventory.", outcome: "Company denied; no SEC action or restatement found.", sources: ["https://fortune.com/2024/11/20/short-seller-takes-aim-at-beloved-gen-z-makeup-brand-e-l-f-beauty/"]}
+ADM:
+  - {date: "2024-01-22", type: internal_investigation, by: company, description: "Nutrition segment CFO placed on leave during an investigation of intersegment transactions (date from press coverage, search result).", outcome: "SEC settlement 2026-01-27, $40M penalty, no admit or deny; DOJ closed its probe; consolidated results not affected.", sources: ["https://www.sec.gov/Archives/edgar/data/7084/000119312526025560/d884185d8k.htm"]}
+M:
+  - {date: "2024-11-25", type: hidden_expenses, by: company, description: "An employee hid about $132M-$154M of delivery expenses from Q4 2021 to November 2024; Q3 release delayed.", outcome: "Investigation closed December 2024 with a material weakness (search result); no SEC action found.", sources: ["https://www.sec.gov/Archives/edgar/data/794367/000079436724000199/finalm3q24preliminaryearni.htm"]}
+LOVE:
+  - {date: "2023-08-15", type: restatement, by: company, description: "Item 4.02 non-reliance: concealed shipping costs required restatement.", outcome: "SEC charges 2024-10-29 against the company, ex-CFO and ex-controller; company settled for $1.5M.", sources: ["https://www.sec.gov/Archives/edgar/data/1701758/000162828023029668/love-20230815.htm", "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26166"]}
+controls_note: >-
+  A light search of the eleven controls (2019-2025) found one item: Walmart's 2019 SEC order on FCPA books-and-records
+  and internal-controls violations, not a restatement. "None found" for the others means nothing surfaced, not proof
+  of absence.

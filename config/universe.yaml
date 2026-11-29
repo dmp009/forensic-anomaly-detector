@@ -1,0 +1,28 @@
+# The screen's universe. Chosen with hindsight on purpose: eight US companies that later faced accounting
+# allegations, restatements or SEC action, and eleven large-cap controls. The test is whether the screen separates
+# the two groups using only what was public on the screen date, not whether it would have found them live.
+screen_date: "2024-06-30"      # latest 10-K filed on or before this date; forward returns start the next session
+forward_months: 12
+fiscal_years: 5                # ratio panel length (one more year is fetched for the first year-over-year index)
+
+companies:
+  # ticker: [name, cik, sector ETF, group]
+  SMCI: [Super Micro Computer, "0001375365", XLK, flagged_later]
+  CVNA: [Carvana, "0001690820", XLY, flagged_later]
+  PLUG: [Plug Power, "0001093691", XLI, flagged_later]
+  XYZ:  [Block, "0001512673", XLF, flagged_later]
+  ELF:  [e.l.f. Beauty, "0001600033", XLP, flagged_later]
+  ADM:  [Archer-Daniels-Midland, "0000007084", XLP, flagged_later]
+  M:    [Macy's, "0000794367", XLY, flagged_later]
+  LOVE: [Lovesac, "0001701758", XLY, flagged_later]
+  MSFT: [Microsoft, "0000789019", XLK, control]
+  KO:   [Coca-Cola, "0000021344", XLP, control]
+  PG:   [Procter & Gamble, "0000080424", XLP, control]
+  COST: [Costco, "0000909832", XLP, control]
+  JNJ:  [Johnson & Johnson, "0000200406", XLV, control]
+  HD:   [Home Depot, "0000354950", XLY, control]
+  CAT:  [Caterpillar, "0000018230", XLI, control]
+  ADP:  [Automatic Data Processing, "0000008670", XLI, control]
+  PEP:  [PepsiCo, "0000077476", XLP, control]
+  WMT:  [Walmart, "0000104169", XLP, control]
+  LIN:  [Linde, "0001707925", XLB, control]
