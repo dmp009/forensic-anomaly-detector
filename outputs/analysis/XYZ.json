@@ -1,0 +1,7 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [],
+ "composite_risk_score": 3.0,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass. Block's headline red flags do not survive contact with the filings: the large first-reported-versus-later CFO revisions (-30% FY19, -55% FY20) are explained by management as a Q4 2021 reclassification of customer-fund flows to financing, not a restatement, and there are no 10-K/As. Beneish crossed the -1.78 line in FY21/FY22 but is back at -2.43; DSO/DIO/DPO are 2-4 days. Bitcoin is gross-reported at 3-5% of gross profit, and management says so repeatedly, so the revenue growth is disclosed as low quality, not hidden. Weak points are thin GAAP earnings (NI $10M, CFO $101M after $1.2B working-capital outflow, SBC $1.3B), a grey-zone Altman Z of 2.76, and the March 2023 user-metric allegation, which the MD&A text never addresses. None of that is a narrative-versus-numbers contradiction in the supplied text. No short on forensic grounds; monitor Cash App loss reserves (accrued transaction losses fell $64.5M to $54.0M while losses rose 20%)."
+}

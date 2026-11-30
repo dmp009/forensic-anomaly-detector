@@ -1,0 +1,7 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [],
+ "composite_risk_score": 1.5,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass. Home Depot's panel is clean: M-Score -2.81 for FY2023, Altman Z about 7.4, DSO flat at 8 days, gross margin stable at 33.4-34.1% and no 10-K/As. The only M-Score near the flag was FY2020 (-1.81), driven by the HD Supply acquisition's effect on asset quality. FY2023 operating cash flow of $21.2B exceeds net earnings because inventory was run down by about $3.9B, and management says so. The one-time vendor litigation settlement that helped SG&A is disclosed. Nothing in management's text contradicts the numbers. No short case."
+}

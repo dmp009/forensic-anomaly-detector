@@ -1,0 +1,7 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [],
+ "composite_risk_score": 1.5,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass. Microsoft's numbers and narrative line up: CFO/NI of 1.21-1.37 every year, negative accruals ratio (-0.04 to -0.06), DSO flat at 81-86 days, Beneish M-Score between -2.65 and -2.41 (well under the -1.78 flag), Altman Z above 4.8, and no 10-K/A filings. The one item worth noting, the server useful-life change that lifted FY2021-FY2023 gross margin and pushes DEPI to 1.40-1.45, is disclosed and quantified with margins shown both with and without it, so it is not a hidden inconsistency. Management also discloses Windows OEM channel-inventory weakness and the Q2 FY2023 charge candidly. No narrative-versus-numbers gap found; nothing to short."
+}

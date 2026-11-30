@@ -1,0 +1,36 @@
+[
+ {
+  "source": "Wirecard Annual Report 2016 (combined management report)",
+  "filed": "2017-04",
+  "url": "https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf",
+  "kind": "annual_report",
+  "paragraphs": [
+   "(p. 70) \"stood at 29.9 percent for the full 2016 fiscal year\"",
+   "(p. 87) \"so-called BIN sponsorship models with third party banks can be used\""
+  ]
+ },
+ {
+  "source": "Wirecard Annual Report 2017 (combined management report)",
+  "filed": "2018-04",
+  "url": "https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2017.pdf",
+  "kind": "annual_report",
+  "paragraphs": [
+   "(p. 61) \"stood at 27.7 percent for the full 2017 fiscal year\"",
+   "(p. 7) \"Consolidated revenues increased by 44.9 percent to EUR 1.5 billion\"",
+   "(p. 179) \"Receivables and liabilities of acquiring business are transitory in nature\""
+  ]
+ },
+ {
+  "source": "Wirecard Annual Report 2018 (combined management report)",
+  "filed": "2019-04",
+  "url": "https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2018.pdf",
+  "kind": "annual_report",
+  "paragraphs": [
+   "(p. 43) \"stood at 27.8 percent for the full 2018 fiscal year\"",
+   "(p. 8) \"Consolidated revenues increased by 35.4 per cent\"",
+   "(p. 124) \"receivables from credit card organisations, banks and acquiring partners\"",
+   "(p. 74) \"secure a comfortable liquidity situation at all times\"",
+   "(p. 77) \"Merchant Cash Advance or real-time payouts of transac-tions made\""
+  ]
+ }
+]

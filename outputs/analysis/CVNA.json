@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [
+  {
+   "gap_id": "G1",
+   "metric_trend": "DSO rose from 4 days (FY2019) to 9 days (FY2023), more than doubling, while AQI stayed elevated (1.79 in FY2021, 1.19 in FY2023). Related-party revenue is large: $145M of $753M other sales and revenues (19%) in FY2023 ($176M of $741M in FY2022), mostly DriveTime-linked commissions and profit-sharing. Scale is small against $10.8B revenue, so this is a watch item, not an anomaly.",
+   "contradictory_management_claim": {
+    "quote": "Profit-sharing payments will begin when the underlying VSCs reach a specified level",
+    "context": "Profit-sharing revenue from DriveTime, a related party, is booked on an expected-value estimate before any cash is paid.",
+    "source": "10-K MD&A, fiscal year ended 2023-12-31",
+    "date": "2024-02-22",
+    "ref": "D3.P26"
+   },
+   "severity_score": 3.5,
+   "fraud_pattern_match": "related_party_transactions",
+   "recommended_diligence_step": "Pull the DriveTime master dealer agreement and related-party note. Size accrued profit-share receivables, compare the estimated amounts with cash actually received to date, and test the arm's-length terms of the DriveTime wholesale and commission flows."
+  },
+  {
+   "gap_id": "G2",
+   "metric_trend": "Gross margin went from 9.2% (FY2022) to 16.0% (FY2023), and retail GPU from $900 to $2,385, while SG&A fell from 20.1% to 16.7% of revenue. Management says warranty (~$350 per unit in Q4) and outbound logistics sit in SG&A, not cost of sales, and reconditioning overhead is capitalized into inventory. Together these flatter the gross-profit headline. DIO also fell from 106 to 46 days.",
+   "contradictory_management_claim": {
+    "quote": "We include expenses associated with our post-sale limited warranty in SG&A expense",
+    "context": "The release explains why Carvana's reported retail GPU is not comparable with peers, who report these costs in cost of sales.",
+    "source": "Earnings release (8-K Item 2.02), period ended 2023-12-31",
+    "date": "2024-02-22",
+    "ref": "D4.P2"
+   },
+   "severity_score": 3.0,
+   "fraud_pattern_match": "capitalized_expenses",
+   "recommended_diligence_step": "Rebuild retail GPU on a peer-consistent basis by moving warranty and outbound logistics into cost of sales. Test the amount of indirect reconditioning overhead capitalized per unit year over year, and review lower-of-cost-or-NRV adjustments."
+  }
+ ],
+ "composite_risk_score": 4.0,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass on accounting grounds. Beneish M-Score is -2.70 (clean), accruals are negative and there are no 10-K/As. Net income of $450M in FY2023 leans on an $878M one-time debt-extinguishment gain, and operating cash flow came from running down inventory and loan receivables, but management states both openly. Two items to monitor: about 19% of other revenue comes from related parties, with DriveTime profit-share booked on estimates, and GPU is flattered by cost classification versus peers. The real risk is leverage ($5.6B debt, Altman Z 2.19 grey), a credit and balance-sheet story, not an accounting-fraud short."
+}

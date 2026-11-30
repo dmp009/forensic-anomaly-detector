@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet (in-session)",
+  "gaps": [
+    {
+      "gap_id": "G1",
+      "metric_trend": "Acquiring-business receivables rose every year, EUR 283.9m (2014) to 442.0m (2017) to 684.9m (2018), +55% in 2018 against revenue +35%. They are 34% of 2018 revenue. Reported DSO moved 174 to 189 days in 2018 and stays near 190-215 days. A balance that grows each year does not look transitory.",
+      "contradictory_management_claim": {
+        "quote": "Receivables and liabilities of acquiring business are transitory in nature",
+        "context": "Management uses this to justify treating acquiring-business receivables and liabilities as timing items outside adjusted operating cash flow.",
+        "source": "Wirecard Annual Report 2017 (combined management report)",
+        "date": "2018-04",
+        "ref": "D2.P3"
+      },
+      "severity_score": 4.5,
+      "fraud_pattern_match": "receivables_quality_deterioration",
+      "recommended_diligence_step": "Get the aging, counterparty names and collection history of the EUR 684.9m. Test subsequent cash receipts. Confirm balances directly with the acquiring partners. Reconcile the growth in 2018 to processed volumes."
+    },
+    {
+      "gap_id": "G2",
+      "metric_trend": "First-reported cash conversion (CFO/NI) jumped from 1.10 in 2016 to 2.17 in 2017 and 2.16 in 2018. Reported 2018 OCF is EUR 750m against management's adjusted EUR 500.1m, a EUR 250m difference. The FY2016 report widened the OCF definition and restated FY2015 OCF from 178.3m to 357.9m.",
+      "contradictory_management_claim": {
+        "quote": "Receivables and liabilities of acquiring business are transitory in nature",
+        "context": "The same transitory framing lets management present a lower adjusted OCF while the statutory OCF, with banking items, is far above net income.",
+        "source": "Wirecard Annual Report 2017 (combined management report)",
+        "date": "2018-04",
+        "ref": "D2.P3"
+      },
+      "severity_score": 3.5,
+      "fraud_pattern_match": "none_yet",
+      "recommended_diligence_step": "Rebuild OCF with and without banking operations for 2015-2018. Identify which liabilities to merchants and customers fund the surplus. Check how much cash is held by third parties or in trust and whether it is freely available."
+    }
+  ],
+  "composite_risk_score": 4.0,
+  "recommendation": "pass",
+  "short_thesis_or_pass": "Pass for now. The quantitative panel does not show classic manipulation: Beneish M-Score is below the -1.78 threshold every year, Altman is safe, gross margin and SG&A are stable, and accruals are negative. The two points that remain are a receivables book of EUR 685m that grew faster than revenue while management calls it transitory, and statutory cash flow about double net income after an OCF redefinition. Neither is an inconsistency strong enough to support a short on this evidence alone. Verify the receivable balances and the quality of cash before reconsidering."
+}

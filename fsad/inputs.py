@@ -79,12 +79,16 @@ def commentary(docs: list[dict]) -> str:
     return "\n".join(parts)
 
 
-def render(name: str, ticker: str, screen: str, table: str, hist: list[str], docs: list[dict], note: str = "") -> str:
-    return (f"# {name} ({ticker}): forensic screen as of {screen}\n\n{note}"
-            "## (1) Five-year quantitative ratio panel (XBRL values as first reported)\n\n"
+PANEL_HEAD = "Five-year quantitative ratio panel (XBRL values as first reported)"
+TEXT_HEAD = ("Management commentary: MD&A and earnings releases (transcripts not available; the release is "
+             "management's own text for the same quarter)")
+
+
+def render(name: str, ticker: str, screen: str, table: str, hist: list[str], docs: list[dict], note: str = "",
+           panel_head: str = PANEL_HEAD, text_head: str = TEXT_HEAD) -> str:
+    return (f"# {name} ({ticker}): forensic screen as of {screen}\n\n{note}## (1) {panel_head}\n\n"
             f"{table}\n\n## Restatement history\n\n" + "\n".join(f"- {h}" for h in hist)
-            + "\n\n## (2) Management commentary: MD&A and earnings releases (transcripts not available; the release "
-            "is management's own text for the same quarter)\n\n" + commentary(docs))
+            + f"\n\n## (2) {text_head}\n\n" + commentary(docs))
 
 
 def build() -> None:

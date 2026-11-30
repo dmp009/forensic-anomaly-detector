@@ -1,0 +1,7 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [],
+ "composite_risk_score": 1.5,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass. Coca-Cola's panel is clean: CFO/NI of 1.08-1.29 each year, negative accruals ratio, DSO falling from 39 to 27 days, DIO stable at 81-89, Beneish M-Score between -2.76 and -2.31 (below the -1.78 flag), Altman Z around 4, and no 10-K/A filings. The commentary supplied is mostly business description, risk factors and legal proceedings (the disclosed IRS tax dispute is reserved at $423M at 2022 year-end), plus an earnings release whose non-GAAP reconciliations tie to GAAP. Nothing in management's text contradicts the numbers. Minor watch item for diligence only: prepaid and other current assets rose from $3.2B to $5.2B in 2023, with no narrative claim attached. No short case."
+}

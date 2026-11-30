@@ -1,0 +1,118 @@
+{
+ "window": [
+  "2024-07-01",
+  "2025-06-30"
+ ],
+ "n": 19,
+ "rules": {
+  "flag_quant": {
+   "flagged": [
+    "SMCI",
+    "ELF"
+   ],
+   "mean_excess_flagged": -0.4987446478978459,
+   "mean_excess_not_flagged": -0.0028401320075106735,
+   "median_excess_flagged": -0.4987446478978459,
+   "median_excess_not_flagged": -0.04248431144067255,
+   "flagged_underperformed_by_25pct": [
+    "SMCI",
+    "ELF"
+   ],
+   "precision_vs_later_events": 1.0,
+   "recall_vs_later_events": 0.25
+  },
+  "flag_llm": {
+   "flagged": [
+    "LOVE"
+   ],
+   "mean_excess_flagged": -0.36845916413116697,
+   "mean_excess_not_flagged": -0.03762846532178924,
+   "median_excess_flagged": -0.36845916413116697,
+   "median_excess_not_flagged": -0.06180266004653123,
+   "flagged_underperformed_by_25pct": [
+    "LOVE"
+   ],
+   "precision_vs_later_events": 1.0,
+   "recall_vs_later_events": 0.125
+  },
+  "flag_screen": {
+   "flagged": [
+    "SMCI",
+    "ELF",
+    "LOVE"
+   ],
+   "mean_excess_flagged": -0.4553161533089529,
+   "mean_excess_not_flagged": 0.020011057500217845,
+   "median_excess_flagged": -0.48224555074408915,
+   "median_excess_not_flagged": -0.031821988632665166,
+   "flagged_underperformed_by_25pct": [
+    "SMCI",
+    "ELF",
+    "LOVE"
+   ],
+   "precision_vs_later_events": 1.0,
+   "recall_vs_later_events": 0.375
+  }
+ },
+ "auc_composite_vs_later_events": 1.0,
+ "auc_m_score_vs_later_events": 0.6136363636363636,
+ "companies_with_public_history_at_screen": [
+  "ADM",
+  "LOVE",
+  "PLUG",
+  "SMCI",
+  "XYZ"
+ ],
+ "auc_composite_excluding_public_history": 1.0,
+ "llm_cutoff_sensitivity": {
+  "3.0": {
+   "flagged": [
+    "SMCI",
+    "CVNA",
+    "PLUG",
+    "XYZ",
+    "ELF",
+    "ADM",
+    "LOVE"
+   ],
+   "mean_excess_flagged": -0.12210089587175153,
+   "precision": 1.0
+  },
+  "4.0": {
+   "flagged": [
+    "SMCI",
+    "CVNA",
+    "PLUG",
+    "ELF",
+    "ADM",
+    "LOVE"
+   ],
+   "mean_excess_flagged": -0.10475759578823872,
+   "precision": 1.0
+  },
+  "5.0": {
+   "flagged": [
+    "SMCI",
+    "PLUG",
+    "LOVE"
+   ],
+   "mean_excess_flagged": -0.49050792188732134,
+   "precision": 1.0
+  },
+  "6.0": {
+   "flagged": [
+    "LOVE"
+   ],
+   "mean_excess_flagged": -0.36845916413116697,
+   "precision": 1.0
+  }
+ },
+ "all_underperformed_by_25pct": [
+  "SMCI",
+  "PLUG",
+  "ELF",
+  "M",
+  "LOVE",
+  "PEP"
+ ]
+}

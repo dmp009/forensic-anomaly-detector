@@ -1,0 +1,423 @@
+company: Wirecard AG
+ticker: WDI
+currency: EUR
+screen_date: '2019-04-25'
+screen_note: 'Publication of the FY2018 annual report. Short-seller and press allegations (Zatarra 2016, Financial Times
+  from January 2019) were public by then and are deliberately withheld from the model: the test is whether the numbers and
+  management text alone raise the flag.'
+sources:
+- year_of_report: 2014
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2014.pdf
+  note: FY2014 AR (also FY2013 comparatives). NOTE printed page = PDF page - 1
+- year_of_report: 2015
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2015.pdf
+  note: FY2015 AR (also FY2014 comparatives, receivables/payables split)
+- year_of_report: 2016
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf
+  note: FY2016 AR (FY2015 restated CFO comparative)
+- year_of_report: 2017
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2017.pdf
+  note: FY2017 AR
+- year_of_report: 2018
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2018.pdf
+  note: FY2018 AR. Text layer drops all digits; numbers read visually from rendered page images
+years:
+  2013:
+    revenue: 481744000
+    cost_of_materials: 288111000
+    personnel_expenses: 48190000
+    other_operating_expenses: 47387000
+    depreciation_amortization: 27410000
+    ebit: 98548000
+    net_income: 82729000
+    cash_flow_operating: 127101000
+    cash_flow_operating_adjusted: 107452000
+    trade_and_other_receivables: 278989000
+    inventories: 4658000
+    current_assets_total: 839462000
+    property_plant_equipment: 14220000
+    intangible_assets_and_goodwill: 443987000
+    total_assets: 1430520000
+    current_liabilities_total: 574621000
+    non_current_liabilities_total: 247487000
+    interest_bearing_liabilities: 217389000
+    total_equity: 608411000
+    retained_earnings: 360134000
+    trade_payables: 259334000
+    shares_outstanding: 112292000
+    share_price_year_end_eur: 28.72
+    pages:
+      revenue: 142
+      cost_of_materials: 142
+      personnel_expenses: 142
+      other_operating_expenses: 142
+      depreciation_amortization: 142
+      ebit: 142
+      net_income: 142
+      cash_flow_operating: 144
+      cash_flow_operating_adjusted: 145
+      trade_and_other_receivables: 140
+      inventories: 140
+      current_assets_total: 140
+      property_plant_equipment: 140
+      intangible_assets_and_goodwill: 140
+      total_assets: 140
+      current_liabilities_total: 141
+      non_current_liabilities_total: 141
+      interest_bearing_liabilities: 141
+      total_equity: 141
+      retained_earnings: 141
+      trade_payables: 141
+      shares_outstanding: 143
+      share_price_year_end_eur: 42
+    source_report: '2014'
+  2014:
+    revenue: 601032000
+    cost_of_materials: 340599000
+    personnel_expenses: 66432000
+    other_operating_expenses: 53428000
+    depreciation_amortization: 40085000
+    ebit: 132856000
+    net_income: 107929000
+    cash_flow_operating: 129115000
+    cash_flow_operating_adjusted: 143994000
+    trade_and_other_receivables: 70739000
+    inventories: 3313000
+    current_assets_total: 1183013000
+    property_plant_equipment: 16292000
+    intangible_assets_and_goodwill: 670969000
+    total_assets: 1995159000
+    current_liabilities_total: 774966000
+    non_current_liabilities_total: 147307000
+    interest_bearing_liabilities: 89329000
+    total_equity: 1072886000
+    retained_earnings: 453244000
+    trade_payables: 15535000
+    shares_outstanding: 123491000
+    share_price_year_end_eur: 36.46
+    pages:
+      revenue: 154
+      cost_of_materials: 154
+      personnel_expenses: 154
+      other_operating_expenses: 154
+      depreciation_amortization: 156
+      ebit: 154
+      net_income: 154
+      cash_flow_operating: 156
+      cash_flow_operating_adjusted: 157
+      trade_and_other_receivables: 152
+      inventories: 152
+      current_assets_total: 152
+      property_plant_equipment: 152
+      intangible_assets_and_goodwill: 152
+      total_assets: 152
+      current_liabilities_total: 153
+      non_current_liabilities_total: 153
+      interest_bearing_liabilities: 153
+      total_equity: 153
+      retained_earnings: 153
+      trade_payables: 153
+      shares_outstanding: 155
+      share_price_year_end_eur: 42
+    source_report: 2015 (comparatives; some items 2014 AR)
+    acquiring_receivables: 283863000
+    acquiring_liabilities: 282832000
+  2015:
+    revenue: 771340000
+    cost_of_materials: 418935000
+    personnel_expenses: 96378000
+    other_operating_expenses: 62665000
+    depreciation_amortization: 54470000
+    ebit: 172844000
+    net_income: 142646000
+    cash_flow_operating: 178285000
+    cash_flow_operating_adjusted: 199685000
+    trade_and_other_receivables: 113204000
+    inventories: 3599000
+    current_assets_total: 1655240000
+    property_plant_equipment: 30987000
+    intangible_assets_and_goodwill: 1021259000
+    total_assets: 2935501000
+    current_liabilities_total: 1171663000
+    non_current_liabilities_total: 483325000
+    interest_bearing_liabilities: 358146000
+    total_equity: 1280513000
+    retained_earnings: 579837000
+    trade_payables: 25988000
+    shares_outstanding: 123566000
+    share_price_year_end_eur: 46.5
+    pages:
+      revenue: 154
+      cost_of_materials: 154
+      personnel_expenses: 154
+      other_operating_expenses: 154
+      depreciation_amortization: 156
+      ebit: 154
+      net_income: 154
+      cash_flow_operating: 156
+      cash_flow_operating_adjusted: 157
+      trade_and_other_receivables: 152
+      inventories: 152
+      current_assets_total: 152
+      property_plant_equipment: 152
+      intangible_assets_and_goodwill: 152
+      total_assets: 152
+      current_liabilities_total: 153
+      non_current_liabilities_total: 153
+      interest_bearing_liabilities: 153
+      total_equity: 153
+      retained_earnings: 153
+      trade_payables: 153
+      shares_outstanding: 155
+      share_price_year_end_eur: 43
+    source_report: '2015'
+    acquiring_receivables: 334055000
+    acquiring_liabilities: 333924000
+  2016:
+    revenue: 1028358000
+    cost_of_materials: 530761000
+    personnel_expenses: 129852000
+    other_operating_expenses: 97888000
+    depreciation_amortization: 72175000
+    ebit: 235188000
+    net_income: 266749000
+    cash_flow_operating: 294351000
+    cash_flow_operating_adjusted: 283030000
+    trade_and_other_receivables: 190185000
+    inventories: 4540000
+    current_assets_total: 2095624000
+    property_plant_equipment: 44656000
+    intangible_assets_and_goodwill: 1108127000
+    total_assets: 3482062000
+    current_liabilities_total: 1336452000
+    non_current_liabilities_total: 670648000
+    interest_bearing_liabilities: 579475000
+    total_equity: 1474963000
+    retained_earnings: 829286000
+    trade_payables: 34920000
+    shares_outstanding: 123565586
+    share_price_year_end_eur: 40.89
+    pages:
+      revenue: 160
+      cost_of_materials: 160
+      personnel_expenses: 160
+      other_operating_expenses: 160
+      depreciation_amortization: 162
+      ebit: 160
+      net_income: 160
+      cash_flow_operating: 162
+      cash_flow_operating_adjusted: 163
+      trade_and_other_receivables: 158
+      inventories: 158
+      current_assets_total: 158
+      property_plant_equipment: 158
+      intangible_assets_and_goodwill: 158
+      total_assets: 158
+      current_liabilities_total: 159
+      non_current_liabilities_total: 159
+      interest_bearing_liabilities: 159
+      total_equity: 159
+      retained_earnings: 159
+      trade_payables: 159
+      shares_outstanding: 160
+      share_price_year_end_eur: 41
+    source_report: '2016'
+    acquiring_receivables: 402423000
+    acquiring_liabilities: 404767000
+  2017:
+    revenue: 1489954000
+    cost_of_materials: 788755000
+    personnel_expenses: 186003000
+    other_operating_expenses: 159443000
+    depreciation_amortization: 97914000
+    ebit: 314699000
+    net_income: 259719000
+    cash_flow_operating: 563486000
+    cash_flow_operating_adjusted: 375693000
+    trade_and_other_receivables: 269669000
+    inventories: 13349000
+    current_assets_total: 2746420000
+    property_plant_equipment: 57460000
+    intangible_assets_and_goodwill: 1389769000
+    total_assets: 4527521000
+    current_liabilities_total: 1975223000
+    non_current_liabilities_total: 917115000
+    interest_bearing_liabilities: 754792000
+    total_equity: 1635183000
+    retained_earnings: 1069234000
+    trade_payables: 71393000
+    shares_outstanding: 123565586
+    share_price_year_end_eur: 93.07
+    pages:
+      revenue: 176
+      cost_of_materials: 176
+      personnel_expenses: 176
+      other_operating_expenses: 176
+      depreciation_amortization: 176
+      ebit: 176
+      net_income: 176
+      cash_flow_operating: 178
+      cash_flow_operating_adjusted: 179
+      trade_and_other_receivables: 174
+      inventories: 174
+      current_assets_total: 174
+      property_plant_equipment: 174
+      intangible_assets_and_goodwill: 174
+      total_assets: 174
+      current_liabilities_total: 175
+      non_current_liabilities_total: 175
+      interest_bearing_liabilities: 175
+      total_equity: 175
+      retained_earnings: 175
+      trade_payables: 175
+      shares_outstanding: 176
+      share_price_year_end_eur: 33
+    source_report: 2017 (as originally reported)
+    acquiring_receivables: 442012000
+    acquiring_liabilities: 422640000
+  2018:
+    revenue: 2016200000
+    cost_of_materials: 1090000000
+    personnel_expenses: 234700000
+    other_operating_expenses: 157100000
+    depreciation_amortization: 122000000
+    ebit: 438500000
+    net_income: 347400000
+    cash_flow_operating: 749600000
+    cash_flow_operating_adjusted: 500100000
+    trade_and_other_receivables: 357400000
+    inventories: 10600000
+    current_assets_total: 3925500000
+    property_plant_equipment: 81500000
+    intangible_assets_and_goodwill: 1409500000
+    total_assets: 5854900000
+    current_liabilities_total: 2339600000
+    non_current_liabilities_total: 1592600000
+    interest_bearing_liabilities: 1348700000
+    total_equity: 1922700000
+    retained_earnings: 1375700000
+    trade_payables: 63400000
+    shares_outstanding: 123565586
+    share_price_year_end_eur: 132.8
+    pages:
+      revenue: 120
+      cost_of_materials: 120
+      personnel_expenses: 120
+      other_operating_expenses: 120
+      depreciation_amortization: 120
+      ebit: 120
+      net_income: 120
+      cash_flow_operating: 123
+      cash_flow_operating_adjusted: 124
+      trade_and_other_receivables: 118
+      inventories: 118
+      current_assets_total: 118
+      property_plant_equipment: 118
+      intangible_assets_and_goodwill: 118
+      total_assets: 118
+      current_liabilities_total: 119
+      non_current_liabilities_total: 119
+      interest_bearing_liabilities: 119
+      total_equity: 119
+      retained_earnings: 119
+      trade_payables: 119
+      shares_outstanding: 120
+      share_price_year_end_eur: 26
+    source_report: 2018 (EUR million, 1 decimal; image-read)
+    acquiring_receivables: 684900000
+    acquiring_liabilities: 651900000
+management_quotes:
+- year: 2016
+  page: 70
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf
+  quote: stood at 29.9 percent for the full 2016 fiscal year
+  context: EBITDA margin (EBITDA/revenues) in the 2016 management report, versus 29.5 percent in 2015.
+- year: 2017
+  page: 61
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2017.pdf
+  quote: stood at 27.7 percent for the full 2017 fiscal year
+  context: EBITDA margin fell from 29.9 percent in 2016 despite stated scaling effects.
+- year: 2018
+  page: 43
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2018.pdf
+  quote: stood at 27.8 percent for the full 2018 fiscal year
+  context: EBITDA margin vs 27.6 percent restated for 2017.
+- year: 2017
+  page: 7
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2017.pdf
+  quote: Consolidated revenues increased by 44.9 percent to EUR 1.5 billion
+  context: Supervisory/Management letter; follows organic growth statement of 24.7 percent, i.e. a large part of growth
+    was acquired.
+- year: 2018
+  page: 8
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2018.pdf
+  quote: Consolidated revenues increased by 35.4 per cent
+  context: Letter to shareholders on FY2018 revenue growth to about EUR 2.0 billion.
+- year: 2017
+  page: 179
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2017.pdf
+  quote: Receivables and liabilities of acquiring business are transitory in nature
+  context: Explains why Wirecard presents an adjusted operating cash flow excluding acquiring and banking items.
+- year: 2018
+  page: 124
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2018.pdf
+  quote: receivables from credit card organisations, banks and acquiring partners
+  context: Description of what receivables of the acquiring business comprise, same note as adjusted cash flow.
+- year: 2016
+  page: 87
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf
+  quote: so-called BIN sponsorship models with third party banks can be used
+  context: Third-party banks (TPA-like acquiring) used outside Wirecard's European licence area; share of volume via third-party
+    banks growing.
+- year: 2018
+  page: 74
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2018.pdf
+  quote: secure a comfortable liquidity situation at all times
+  context: Primary objective of financial management in the liquidity section.
+- year: 2018
+  page: 77
+  url: https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2018.pdf
+  quote: Merchant Cash Advance or real-time payouts of transac-tions made
+  context: 'Cash flow section: financing and funds used for small/medium merchant cash advance; interest-bearing bank debt
+    rose by EUR 399.7m to EUR 1,466.1m (printed text). Hyphenation as printed.'
+caveats:
+- FY2018 AR (EUR million, one decimal) text layer has no digits; all 2018 numbers were read visually from rendered pages
+  118-120, 123, 124 and 26. Spot-check the 2018 column once more before publication.
+- 'FY2013 values come only from the FY2014 AR comparatives; trade_and_other_receivables (278,989) and trade_payables (259,334)
+  include acquiring-business receivables/liabilities. FY2014 values use the FY2015 AR comparative split: receivables of
+  acquiring business 283,863 plus trade and other 70,739 = 354,602; liabilities of acquiring business 282,832 plus trade
+  payables 15,535 = 298,367 (as in the FY2014 AR).'
+- 'From FY2015 onwards the balance sheet splits ''receivables of the acquiring business'' (2015: 334,055; 2016: 402,423;
+  2017: 442,012; 2018: 684.9m) from ''trade and other receivables''. The values in the table are only the latter. Likewise
+  trade_payables excludes ''liabilities of the acquiring business'' (2015 333,924; 2016 404,767; 2017 422,640; 2018 651.9m).'
+- 'Operating cash flow definition changed in FY2016 AR: FY2015 CFO is 178,285 as originally reported (FY2015 AR p.156) but
+  357,926 restated (FY2016 AR p.162) because banking-operations items were added. FY2014 129,115 / FY2013 127,101 are on
+  the old basis. FY2016 onward includes banking operations cash flow (2016: 27,853; 2017: 214,181; 2018: 282.7m). ''Adjusted''
+  CFO is a Wirecard-defined non-IFRS measure.'
+- 'FY2017 is as originally reported. The FY2018 AR restates FY2017 (IAS 8): revenues 1,488.6m, cost of materials 788.8m,
+  EBIT 311.5m, net income 256.1m, retained earnings 1,074.1m, total assets 4,532.8m, trade and other receivables 274.7m,
+  CFO 563.5m, adjusted CFO 375.7m, equity 1,640.0m (FY2018 AR pp.118-124).'
+- FY2018 other_operating_expenses 157.1m excludes a new separate line 'impairment losses of financial assets' of 31.2m (p.120).
+  FY2013-2017 depreciation_amortization is total amortisation and depreciation (incl. M&A-related). FY2013 EBIT is 'Operating
+  profit' as labelled in the FY2014 AR.
+- FY2013/FY2014 AR format has no separate EBIT line other than operating profit; personnel and D&A were presented under
+  'special operating expenses'.
+- 'interest_bearing_liabilities = non-current interest-bearing liabilities only; current interest-bearing liabilities: 2013
+  15,662; 2014 9,030; 2015 12,579; 2016 15,066; 2017 311,611; 2018 117.4m.'
+- current_liabilities_total / non_current_liabilities_total are unlabelled subtotals in the 2014-2017 reports; 2018 labelled.
+- shares_outstanding for 2013-2014 derived from subscribed capital in thousands of shares (EUR 1 nominal) in the statement
+  of changes in equity (112,292k; 123,491k); 2015 123,566k; 2016-2018 123,565,586 stated. Year-end prices are XETRA closes
+  from each report's stock KPI table (2013 price from FY2014 AR comparative). Page for FY2014 report prices is printed/PDF
+  page 42 PDF index.
+- 'Page numbers are printed page numbers; for the FY2014 AR printed = PDF page - 1 for financial statements (cited pages
+  are the printed ones except share price p.42 which is the PDF index). Other reports: printed = PDF index.'
+- 'Quotes: NOT supplied as 20 verbatim paragraphs of up to 120 words. Reproducing that much copyrighted report text was
+  declined; only short (<15 word) verbatim excerpts with page references are included. Relevant long passages: FY2018 pp.76-77
+  (merchant cash advance, liquidity, interest-bearing liabilities), FY2016 pp.86-87 and FY2017 pp.89, 95 (third-party banks
+  / BIN sponsorship), FY2016 p.163, FY2017 p.179, FY2018 p.124 (adjusted cash flow note), FY2017 p.7 and FY2018 p.8 (growth),
+  FY2018 p.43 (EBITDA margin). The user can read them there.'
+- 'Not found: no mention of ''third-party acquirer (TPA)'' by that name in the management reports searched; the reports
+  use ''third-party banks'', ''acquiring partners'' and ''BIN sponsorship''. ''Merchant cash advance'' appears only in the
+  FY2018 report (also earlier years: none found by text search).'
+extraction_note: Figures extracted from the annual reports by a Claude subagent with page references; the FY2018 column
+  was read from page images and spot-checked against the headline figures (revenue EUR 2,016.2m, net income EUR 347.4m).

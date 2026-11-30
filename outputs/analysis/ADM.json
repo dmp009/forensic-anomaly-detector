@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [
+  {
+   "gap_id": "G1",
+   "metric_trend": "Consolidated ratios are clean in FY23 (Beneish -2.69, accruals -0.017, no 10-K/A), so the problem sits at segment level: Nutrition operating profit fell 36% to $427M for FY23 and was -$10M in Q4, the Nutrition segment CFO was put on leave on 2024-01-22, the 10-K and Q4 release were delayed, and Nutrition outlook was withdrawn. Intersegment sales not at market flowed into the Nutrition segment's reported results.",
+   "contradictory_management_claim": {
+    "quote": "The immaterial error corrections generally arise from the measurement of intersegment sales pricing",
+    "context": "Management calls the corrections immaterial in the same filing that reports a material weakness in controls over intersegment sales and an ongoing investigation.",
+    "source": "10-K MD&A, fiscal year ended 2023-12-31",
+    "date": "2024-03-12",
+    "ref": "D3.P5"
+   },
+   "severity_score": 5.5,
+   "fraud_pattern_match": "none_yet",
+   "recommended_diligence_step": "Obtain the Audit Committee investigation findings and the per-year, per-segment size of the intersegment pricing and rebate corrections for FY19-FY23; test whether Nutrition profit and AS&O/Carbohydrate Solutions profit were shifted across segments (segment disclosures, ROIC-based bonus metrics); read Item 9A remediation plan and any SEC correspondence or subpoena disclosure."
+  },
+  {
+   "gap_id": "G2",
+   "metric_trend": "Operating cash flow was -$5.5B (FY19), -$2.4B (FY20), +$6.6B, +$3.5B, +$4.5B (FY23) against cumulative net income of about $13.5B, so five-year CFO/NI is roughly 0.5x; FY23 CFO/NI of 1.28 is helped by a $2.9B inventory decline. FY19-FY20 CFO was depressed by receivable securitization deferred-purchase-price flows that moved to investing ($4.6B in FY20).",
+   "contradictory_management_claim": {
+    "quote": "generating strong cash flows that allow us to accelerate the return of cash",
+    "context": "The CEO describes the FY23 cash generation as strong in the release that follows the intersegment-controls finding, while reported CFO is a recent and volatile series that depends on securitization classification and inventory liquidation.",
+    "source": "Earnings release (8-K Item 2.02), period ended 2023-12-31",
+    "date": "2024-03-12",
+    "ref": "D5.P1"
+   },
+   "severity_score": 3.0,
+   "fraud_pattern_match": "receivables_quality_deterioration",
+   "recommended_diligence_step": "Recompute CFO adding back beneficial-interest collections from securitized receivables to show a like-for-like series; reconcile the $2.9B inventory decline and $2.1B drop in brokerage-customer payables to cash; check whether securitization utilization ($2.6B at FY22) and receivable sales are changing around period-end."
+  }
+ ],
+ "composite_risk_score": 4.5,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass for now, but keep on the watchlist. ADM is the one name here with a real control failure: management found intersegment sales not recorded at market, concluded there is a material weakness, the Nutrition segment CFO was put on leave, the 10-K was delayed, and an SEC inquiry is mentioned. Calling the corrections immaterial while disclosing a material weakness is the clearest narrative-versus-numbers tension. But the effect is a transfer between segments that eliminates on consolidation: Beneish (-2.69), accruals (-0.017), DSO (16 days) and the absence of any 10-K/A show no consolidated earnings inflation. Weak cash conversion before FY21 is a disclosed securitization-classification effect. A short needs evidence the corrections reach consolidated earnings or that the investigation widens; until the Audit Committee findings or an amendment appear, there is no basis."
+}

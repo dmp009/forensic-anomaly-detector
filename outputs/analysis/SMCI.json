@@ -1,0 +1,23 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [
+  {"gap_id": "G1",
+   "metric_trend": "FY2022: net income $285M but CFO -$441M (accruals ratio +0.267, CFO/NI -1.55) while gross margin rose 15.0% to 15.4% and DIO stayed 128 days on revenue +46%.",
+   "contradictory_management_claim": {"quote": "higher capitalization of manufacturing overhead due to higher inventory levels", "context": "Management lists capitalized overhead in inventory as a driver of the FY2022 gross margin increase, a cost deferral that lifts margin while cash flow turned sharply negative.", "source": "10-K MD&A, fiscal year ended 2022-06-30", "date": "2022-08-29", "ref": "D2.P23"},
+   "severity_score": 5.0, "fraud_pattern_match": "capitalized_expenses",
+   "recommended_diligence_step": "Quantify overhead capitalized into inventory vs. period expense for FY2021-FY2023, test absorption rates, and rerun gross margin with FY2021 absorption."},
+  {"gap_id": "G2",
+   "metric_trend": "DSO rose 41 to 59 days (FY2019-FY2022) and stayed 59 in FY2023; Beneish AQI jumped to 2.01 in FY2023 and M-Score -1.76 sits just above the -1.78 flag threshold.",
+   "contradictory_management_claim": {"quote": "We monitor the credit profile and payment history of our customers", "context": "Management asserts active customer credit monitoring while receivable days lengthened by about 18 days and the filing attributes the cash drain to inventories and receivables.", "source": "10-K MD&A, fiscal year ended 2022-06-30", "date": "2022-08-29", "ref": "D2.P5"},
+   "severity_score": 3.5, "fraud_pattern_match": "receivables_quality_deterioration",
+   "recommended_diligence_step": "Obtain AR aging, customer concentration, allowance rollforward and extended-terms/financing arrangements; explain the FY2023 AQI spike."},
+  {"gap_id": "G3",
+   "metric_trend": "Q4 FY2023 net sales $2.18B (about 31% of the year, +70% vs Q3 $1.28B, above prior guidance of $1.7-1.9B) while Q4 operating cash flow was -$9M and quarterly gross margin fell to 17.0% from 17.6%.",
+   "contradictory_management_claim": {"quote": "continues to experience record design wins, orders and fast growing backlog", "context": "The preannouncement frames the Q4 revenue surge as demand-driven, but the quarter converted none of it into operating cash.", "source": "Earnings release (8-K Item 2.02), period ended 2023-06-30", "date": "2023-07-20", "ref": "D4.P1"},
+   "severity_score": 4.0, "fraud_pattern_match": "premature_revenue_recognition",
+   "recommended_diligence_step": "Test Q4 shipment cutoff, bill-and-hold and acceptance terms, Q4 receivables at year end and subsequent collections; consider the company's prior SEC revenue-recognition settlement."}
+ ],
+ "composite_risk_score": 5.0,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass for now, keep on watch. Supermicro has an SEC revenue-recognition settlement (2020), an FY2023 Beneish M-Score of -1.76 right at the flag line, DSO up from 41 to 59 days, an FY2022 year of negative operating cash flow with margin help from capitalized overhead, and a Q4 FY2023 revenue spike with no cash. But FY2023 cash conversion normalized (CFO $664M vs NI $640M), DIO fell to 90, and management gives coherent AI-demand explanations, so no direct contradiction supports a short. Revisit if receivables or inventory rebuild without cash backing."
+}

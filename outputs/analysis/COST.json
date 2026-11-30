@@ -1,0 +1,7 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [],
+ "composite_risk_score": 1.5,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass. Costco shows no narrative-versus-numbers gap: DSO is 3-4 days (card receivables settle in about four days), DIO and DPO are steady near 30 days, CFO/NI is 1.26-2.21 and the accruals ratio is negative every year, Beneish M-Score is -2.29 to -2.83 (well below the -1.78 flag; the FY2020 AQI of 2.27 did not push it near the line), Altman Z is above 6, and there are no 10-K/A filings. Items that could look odd are disclosed in the MD&A: the 53-week FY2023, the smaller LIFO charge helping gross margin by 18 bps, gasoline price effects, and the SG&A write-off in the prior year. The FY2023 cash flow jump is largely an inventory drawdown ($17.9B to $16.7B). No short case."
+}

@@ -1,0 +1,7 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [],
+ "composite_risk_score": 1.5,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass. Linde screens clean. Beneish M-Score is -2.4 to -2.8 every year, accruals are negative, cash conversion is 1.5x-3.0x, DSO is steady at 50-56 days, and Altman Z has improved from grey to safe. The two items that could look odd have explicit explanations in the MD&A: the FY23 jump in gross margin (41.7% to 46.8%) comes from 6% price attainment, lower cost pass-through (which management says has minimal profit impact) and the absence of the FY22 $1.0B Russia-related charge, and the FY23 DIO/DPO moves track acquisitions (nexAir) and the engineering backlog. Working-capital drag and lower contract-liability inflows are disclosed as the reason CFO/NI fell. No restatements, no amendments. Not a short on forensic grounds."
+}

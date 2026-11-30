@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [
+  {
+   "gap_id": "G1",
+   "metric_trend": "FY2023 adjusted FCF productivity is stated as 95%. Operating cash flow $16,848M less capex $3,062M is $13,786M, or 93.5% of $14,738M net earnings. The 95% only works after adding back $225M of transitional tax. The headline definition omits that add-back. Gap is about 1.5 points, not material.",
+   "contradictory_management_claim": {
+    "quote": "calculated as operating cash flow less capital spending",
+    "context": "The earnings release describes the 95% productivity figure without mentioning the $225M tax add-back that the 10-K reconciliation uses.",
+    "source": "Earnings release (8-K Item 2.02), period ended 2023-06-30",
+    "date": "2023-07-28",
+    "ref": "D4.P3"
+   },
+   "severity_score": 1.5,
+   "fraud_pattern_match": "none_yet",
+   "recommended_diligence_step": "Tie the release definition to the 10-K reconciliation (D3.P26-D3.P28) and confirm the non-GAAP definition is applied consistently across periods and in compensation metrics."
+  }
+ ],
+ "composite_risk_score": 1.5,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass. P&G's panel is clean: M-Score between -2.91 and -2.43, Altman Z above 4, CFO/NI of 1.1-1.3, negative accruals, and DSO and DIO steady at 23-24 and 57-60 days. Margin swings are explained by commodity costs and pricing, and the cash-flow commentary matches the numbers. The only inconsistency is a minor non-GAAP wording gap on free-cash-flow productivity (95% stated versus about 93.5% on the release's own definition). Supplier-finance and extended payment terms are disclosed, and DPO is falling. No short case."
+}

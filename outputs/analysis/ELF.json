@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet (in-session)",
+ "gaps": [
+  {
+   "gap_id": "G1",
+   "metric_trend": "FY2024 inventory build outran sales. DIO rose from 158 to 233 days. Implied inventory grew roughly 130% against 77% revenue growth and 59% COGS growth. Cash conversion fell to 0.56 (CFO $71M vs NI $128M), the Beneish M-Score crossed the flag at -1.62, and DPO stretched from 61 to 99 days, so payables funded part of the build. Meanwhile gross margin rose 330 bps to 70.7% and management lists 'inventory adjustments' as a gross margin driver.",
+   "contradictory_management_claim": {
+    "quote": "building inventory to support net sales growth",
+    "context": "MD&A attributes the $93.9M inventory increase to supporting growth, with only $10.0M for Naturium and $7.8M for a change in vendor title terms.",
+    "source": "10-K MD&A, fiscal year ended 2024-03-31",
+    "date": "2024-05-23",
+    "ref": "D3.P11"
+   },
+   "severity_score": 4.5,
+   "fraud_pattern_match": "inventory_obsolescence_hiding",
+   "recommended_diligence_step": "Get the excess-and-obsolete reserve rollforward and inventory aging by SKU. Quantify the 'inventory adjustments' benefit in FY2024 gross margin, and test whether days-on-hand excluding Naturium and the vendor title change justify the build. Reconcile payable growth to the vendor-terms change."
+  }
+ ],
+ "composite_risk_score": 4.5,
+ "recommendation": "pass",
+ "short_thesis_or_pass": "Pass, with a diligence flag. Growth is real and receivables are not the issue: DSO is flat at 44 days against 77% revenue growth. The concern is FY2024 inventory, with DIO of 233 days, inventory up far faster than sales, cash conversion of 0.56 and a Beneish M-Score of -1.62 that crosses the -1.78 line. Gross margin also got a lift from 'inventory adjustments', which could mean reserve releases. Management ties the build to growth, Naturium and a vendor-terms change, but that explains only part of it. Without evidence of reserve manipulation this is not a short. Revisit if reserves fall while days on hand keep rising."
+}
