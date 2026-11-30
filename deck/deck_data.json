@@ -1,0 +1,582 @@
+{
+ "results": [
+  {
+   "ticker": "SMCI",
+   "name": "Super Micro Computer",
+   "sector_etf": "XLK",
+   "later_flagged": true,
+   "m_score": -1.7557140494,
+   "z_zone": "safe",
+   "composite_risk_score": 5.0,
+   "recommendation": "pass",
+   "gaps": 3,
+   "max_severity": 5.0,
+   "return_12m": -0.3966663758,
+   "sector_return_12m": 0.1185773692,
+   "excess_12m": -0.5152437451,
+   "flag_quant": true,
+   "flag_llm": false,
+   "flag_screen": true
+  },
+  {
+   "ticker": "CVNA",
+   "name": "Carvana",
+   "sector_etf": "XLY",
+   "later_flagged": true,
+   "m_score": -2.6961186319,
+   "z_zone": "grey",
+   "composite_risk_score": 4.0,
+   "recommendation": "pass",
+   "gaps": 2,
+   "max_severity": 3.5,
+   "return_12m": 1.709770648,
+   "sector_return_12m": 0.1979942744,
+   "excess_12m": 1.5117763736,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "PLUG",
+   "name": "Plug Power",
+   "sector_etf": "XLI",
+   "later_flagged": true,
+   "m_score": -2.186000337,
+   "z_zone": "distress",
+   "composite_risk_score": 5.0,
+   "recommendation": "pass",
+   "gaps": 3,
+   "max_severity": 4.5,
+   "return_12m": -0.3464912157,
+   "sector_return_12m": 0.2413296408,
+   "excess_12m": -0.5878208565,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "XYZ",
+   "name": "Block",
+   "sector_etf": "XLF",
+   "later_flagged": true,
+   "m_score": -2.4340744172,
+   "z_zone": "grey",
+   "composite_risk_score": 3.0,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.0640664183,
+   "sector_return_12m": 0.2902271146,
+   "excess_12m": -0.2261606964,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "ELF",
+   "name": "e.l.f. Beauty",
+   "sector_etf": "XLP",
+   "later_flagged": true,
+   "m_score": -1.6213743622,
+   "z_zone": "safe",
+   "composite_risk_score": 4.5,
+   "recommendation": "pass",
+   "gaps": 1,
+   "max_severity": 4.5,
+   "return_12m": -0.3904780554,
+   "sector_return_12m": 0.0917674953,
+   "excess_12m": -0.4822455507,
+   "flag_quant": true,
+   "flag_llm": false,
+   "flag_screen": true
+  },
+  {
+   "ticker": "ADM",
+   "name": "Archer-Daniels-Midland",
+   "sector_etf": "XLP",
+   "later_flagged": true,
+   "m_score": -2.6918192817,
+   "z_zone": "safe",
+   "composite_risk_score": 4.5,
+   "recommendation": "pass",
+   "gaps": 2,
+   "max_severity": 5.5,
+   "return_12m": -0.0947851366,
+   "sector_return_12m": 0.0917674953,
+   "excess_12m": -0.1865526319,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "M",
+   "name": "Macy's",
+   "sector_etf": "XLY",
+   "later_flagged": true,
+   "m_score": -2.8381456742,
+   "z_zone": "grey",
+   "composite_risk_score": 2.5,
+   "recommendation": "pass",
+   "gaps": 1,
+   "max_severity": 2.5,
+   "return_12m": -0.3273393969,
+   "sector_return_12m": 0.1979942744,
+   "excess_12m": -0.5253336714,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "LOVE",
+   "name": "Lovesac",
+   "sector_etf": "XLY",
+   "later_flagged": true,
+   "m_score": -2.6528747344,
+   "z_zone": "grey",
+   "composite_risk_score": 6.0,
+   "recommendation": "pass",
+   "gaps": 3,
+   "max_severity": 7.0,
+   "return_12m": -0.1704648897,
+   "sector_return_12m": 0.1979942744,
+   "excess_12m": -0.3684591641,
+   "flag_quant": false,
+   "flag_llm": true,
+   "flag_screen": true
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "sector_etf": "XLK",
+   "later_flagged": false,
+   "m_score": -2.5095574957,
+   "z_zone": "safe",
+   "composite_risk_score": 1.5,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.0974177034,
+   "sector_return_12m": 0.1185773692,
+   "excess_12m": -0.0211596658,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "sector_etf": "XLP",
+   "later_flagged": false,
+   "m_score": -2.5613477436,
+   "z_zone": "safe",
+   "composite_risk_score": 1.5,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.1507439629,
+   "sector_return_12m": 0.0917674953,
+   "excess_12m": 0.0589764676,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "sector_etf": "XLP",
+   "later_flagged": false,
+   "m_score": -2.5252521121,
+   "z_zone": "safe",
+   "composite_risk_score": 1.5,
+   "recommendation": "pass",
+   "gaps": 1,
+   "max_severity": 1.5,
+   "return_12m": 0.0030402567,
+   "sector_return_12m": 0.0917674953,
+   "excess_12m": -0.0887272387,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "COST",
+   "name": "Costco",
+   "sector_etf": "XLP",
+   "later_flagged": false,
+   "m_score": -2.834566243,
+   "z_zone": "safe",
+   "composite_risk_score": 1.5,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.1766507805,
+   "sector_return_12m": 0.0917674953,
+   "excess_12m": 0.0848832852,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector_etf": "XLV",
+   "later_flagged": false,
+   "m_score": -2.2323105597,
+   "z_zone": "safe",
+   "composite_risk_score": 2.0,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.0770753308,
+   "sector_return_12m": -0.0541475316,
+   "excess_12m": 0.1312228624,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "HD",
+   "name": "Home Depot",
+   "sector_etf": "XLY",
+   "later_flagged": false,
+   "m_score": -2.8074986489,
+   "z_zone": "safe",
+   "composite_risk_score": 1.5,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.1168732658,
+   "sector_return_12m": 0.1979942744,
+   "excess_12m": -0.0811210087,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "CAT",
+   "name": "Caterpillar",
+   "sector_etf": "XLI",
+   "later_flagged": false,
+   "m_score": -2.6303421041,
+   "z_zone": "safe",
+   "composite_risk_score": 2.0,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.1988453294,
+   "sector_return_12m": 0.2413296408,
+   "excess_12m": -0.0424843114,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "ADP",
+   "name": "Automatic Data Processing",
+   "sector_etf": "XLI",
+   "later_flagged": false,
+   "m_score": -2.4750114477,
+   "z_zone": "grey",
+   "composite_risk_score": 2.0,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.3357237193,
+   "sector_return_12m": 0.2413296408,
+   "excess_12m": 0.0943940785,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "sector_etf": "XLP",
+   "later_flagged": false,
+   "m_score": -2.6764712698,
+   "z_zone": "safe",
+   "composite_risk_score": 1.5,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": -0.1598629067,
+   "sector_return_12m": 0.0917674953,
+   "excess_12m": -0.2516304021,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart",
+   "sector_etf": "XLP",
+   "later_flagged": false,
+   "m_score": -2.7805149137,
+   "z_zone": "safe",
+   "composite_risk_score": 1.5,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.4639017908,
+   "sector_return_12m": 0.0917674953,
+   "excess_12m": 0.3721342955,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  },
+  {
+   "ticker": "LIN",
+   "name": "Linde",
+   "sector_etf": "XLB",
+   "later_flagged": false,
+   "m_score": -2.6833243598,
+   "z_zone": "safe",
+   "composite_risk_score": 1.5,
+   "recommendation": "pass",
+   "gaps": 0,
+   "max_severity": null,
+   "return_12m": 0.1075481786,
+   "sector_return_12m": 0.0297681385,
+   "excess_12m": 0.0777800401,
+   "flag_quant": false,
+   "flag_llm": false,
+   "flag_screen": false
+  }
+ ],
+ "summary": {
+  "window": [
+   "2024-07-01",
+   "2025-06-30"
+  ],
+  "n": 19,
+  "rules": {
+   "flag_quant": {
+    "flagged": [
+     "SMCI",
+     "ELF"
+    ],
+    "mean_excess_flagged": -0.4987446478978459,
+    "mean_excess_not_flagged": -0.0028401320075106735,
+    "median_excess_flagged": -0.4987446478978459,
+    "median_excess_not_flagged": -0.04248431144067255,
+    "flagged_underperformed_by_25pct": [
+     "SMCI",
+     "ELF"
+    ],
+    "precision_vs_later_events": 1.0,
+    "recall_vs_later_events": 0.25
+   },
+   "flag_llm": {
+    "flagged": [
+     "LOVE"
+    ],
+    "mean_excess_flagged": -0.36845916413116697,
+    "mean_excess_not_flagged": -0.03762846532178924,
+    "median_excess_flagged": -0.36845916413116697,
+    "median_excess_not_flagged": -0.06180266004653123,
+    "flagged_underperformed_by_25pct": [
+     "LOVE"
+    ],
+    "precision_vs_later_events": 1.0,
+    "recall_vs_later_events": 0.125
+   },
+   "flag_screen": {
+    "flagged": [
+     "SMCI",
+     "ELF",
+     "LOVE"
+    ],
+    "mean_excess_flagged": -0.4553161533089529,
+    "mean_excess_not_flagged": 0.020011057500217845,
+    "median_excess_flagged": -0.48224555074408915,
+    "median_excess_not_flagged": -0.031821988632665166,
+    "flagged_underperformed_by_25pct": [
+     "SMCI",
+     "ELF",
+     "LOVE"
+    ],
+    "precision_vs_later_events": 1.0,
+    "recall_vs_later_events": 0.375
+   }
+  },
+  "auc_composite_vs_later_events": 1.0,
+  "auc_m_score_vs_later_events": 0.6136363636363636,
+  "companies_with_public_history_at_screen": [
+   "ADM",
+   "LOVE",
+   "PLUG",
+   "SMCI",
+   "XYZ"
+  ],
+  "auc_composite_excluding_public_history": 1.0,
+  "llm_cutoff_sensitivity": {
+   "3.0": {
+    "flagged": [
+     "SMCI",
+     "CVNA",
+     "PLUG",
+     "XYZ",
+     "ELF",
+     "ADM",
+     "LOVE"
+    ],
+    "mean_excess_flagged": -0.12210089587175153,
+    "precision": 1.0
+   },
+   "4.0": {
+    "flagged": [
+     "SMCI",
+     "CVNA",
+     "PLUG",
+     "ELF",
+     "ADM",
+     "LOVE"
+    ],
+    "mean_excess_flagged": -0.10475759578823872,
+    "precision": 1.0
+   },
+   "5.0": {
+    "flagged": [
+     "SMCI",
+     "PLUG",
+     "LOVE"
+    ],
+    "mean_excess_flagged": -0.49050792188732134,
+    "precision": 1.0
+   },
+   "6.0": {
+    "flagged": [
+     "LOVE"
+    ],
+    "mean_excess_flagged": -0.36845916413116697,
+    "precision": 1.0
+   }
+  },
+  "all_underperformed_by_25pct": [
+   "SMCI",
+   "PLUG",
+   "ELF",
+   "M",
+   "LOVE",
+   "PEP"
+  ]
+ },
+ "love": {
+  "model": "claude-sonnet (in-session)",
+  "gaps": [
+   {
+    "gap_id": "G1",
+    "metric_trend": "DIO jumped 8 to 176 days in FY2022 and was still 143 in FY2023; Beneish AQI 2.99 and 2.56 and M-Score -0.80 and -1.03 (above the -1.78 flag) in FY2022-FY2023; FY2023 CFO -$21M vs NI $28M. Later filings cut FY2023 net income 6.2% and raised COGS 0.6% (Item 4.02, concealed shipping costs).",
+    "contradictory_management_claim": {
+     "quote": "Although we have remediated the prior material weakness",
+     "context": "The FY2023 10-K tells investors the earlier IT-controls weakness is fixed, yet five months later management declared non-reliance because shipping costs were mishandled in those same statements.",
+     "source": "10-K MD&A, fiscal year ended 2023-01-29",
+     "date": "2023-03-29",
+     "ref": "D2.P19"
+    },
+    "severity_score": 7.0,
+    "fraud_pattern_match": "capitalized_expenses",
+    "recommended_diligence_step": "Reconcile restated vs. original COGS and inventory by quarter, quantify freight capitalized in inventory (the release cites a $12.1M decline in freight capitalization), and review the audit committee's investigation and remediation findings."
+   },
+   {
+    "gap_id": "G2",
+    "metric_trend": "FY2024 gross margin rose to 57.3% (from 53.1% first reported) while omni-channel comps fell 4.1%, promotions deepened (product margin -100 bps) and SG&A rose 450 bps of sales; inventory fell $21M with freight capitalization falling $12.1M.",
+    "contradictory_management_claim": {
+     "quote": "decrease of 670 basis points in inbound transportation costs",
+     "context": "Management credits nearly all of the margin gain to lower inbound freight, the same cost line that was restated for capitalization, so the gain may partly reflect inventory-cost timing rather than durable economics.",
+     "source": "Earnings release (8-K Item 2.02), period ended 2024-02-04",
+     "date": "2024-04-11",
+     "ref": "D4.P8"
+    },
+    "severity_score": 4.0,
+    "fraud_pattern_match": "capitalized_expenses",
+    "recommended_diligence_step": "Build a freight cost bridge from inbound spend to COGS, test how much high-cost capitalized freight remains in inventory, and compare restated quarterly margins with FY2024 quarterly margins."
+   },
+   {
+    "gap_id": "G3",
+    "metric_trend": "FY2023 Other sales rose $27.9M (+57.4%) to $76.5M, about 18% of the $153M revenue growth, while operating cash flow was -$21M; barter revenue is booked at estimated fair value of media credits and fell 17.5% in FY2024 'on timing'.",
+    "contradictory_management_claim": {
+     "quote": "driven by higher barter inventory transactions",
+     "context": "Management presents the growth in Other sales as demand-driven although part of it is non-cash inventory-for-media-credit swaps valued by management estimates.",
+     "source": "10-K MD&A, fiscal year ended 2023-01-29",
+     "date": "2023-03-29",
+     "ref": "D2.P25"
+    },
+    "severity_score": 4.0,
+    "fraud_pattern_match": "round_tripping",
+    "recommended_diligence_step": "Obtain barter contracts and counterparty, annual barter revenue and media credits used or expiring, and test fair-value estimates against cash media rates and sales prices."
+   }
+  ],
+  "composite_risk_score": 6.0,
+  "recommendation": "pass",
+  "short_thesis_or_pass": "Pass on a pure accounting short, but treat Lovesac as a high-risk, low-trust name. The company restated FY2023 for concealed shipping costs five months after saying its control weakness was remediated, with Beneish M-Scores above the flag in FY2022-FY2023, inventory days of 143-176 and negative FY2023 operating cash flow. FY2024 ratios have normalized (M-Score -2.65, CFO $76M) and the margin rebound has a plausible freight explanation, but comps are -4.1%, SG&A is up 450 bps, and Altman Z has slipped to the grey zone. Re-engage as a short only if the freight-driven margin gain proves to reflect capitalized-cost timing or if barter revenue keeps growing."
+ },
+ "wdi": {
+  "model": "claude-sonnet (in-session)",
+  "gaps": [
+   {
+    "gap_id": "G1",
+    "metric_trend": "Acquiring-business receivables rose every year, EUR 283.9m (2014) to 442.0m (2017) to 684.9m (2018), +55% in 2018 against revenue +35%. They are 34% of 2018 revenue. Reported DSO moved 174 to 189 days in 2018 and stays near 190-215 days. A balance that grows each year does not look transitory.",
+    "contradictory_management_claim": {
+     "quote": "Receivables and liabilities of acquiring business are transitory in nature",
+     "context": "Management uses this to justify treating acquiring-business receivables and liabilities as timing items outside adjusted operating cash flow.",
+     "source": "Wirecard Annual Report 2017 (combined management report)",
+     "date": "2018-04",
+     "ref": "D2.P3"
+    },
+    "severity_score": 4.5,
+    "fraud_pattern_match": "receivables_quality_deterioration",
+    "recommended_diligence_step": "Get the aging, counterparty names and collection history of the EUR 684.9m. Test subsequent cash receipts. Confirm balances directly with the acquiring partners. Reconcile the growth in 2018 to processed volumes."
+   },
+   {
+    "gap_id": "G2",
+    "metric_trend": "First-reported cash conversion (CFO/NI) jumped from 1.10 in 2016 to 2.17 in 2017 and 2.16 in 2018. Reported 2018 OCF is EUR 750m against management's adjusted EUR 500.1m, a EUR 250m difference. The FY2016 report widened the OCF definition and restated FY2015 OCF from 178.3m to 357.9m.",
+    "contradictory_management_claim": {
+     "quote": "Receivables and liabilities of acquiring business are transitory in nature",
+     "context": "The same transitory framing lets management present a lower adjusted OCF while the statutory OCF, with banking items, is far above net income.",
+     "source": "Wirecard Annual Report 2017 (combined management report)",
+     "date": "2018-04",
+     "ref": "D2.P3"
+    },
+    "severity_score": 3.5,
+    "fraud_pattern_match": "none_yet",
+    "recommended_diligence_step": "Rebuild OCF with and without banking operations for 2015-2018. Identify which liabilities to merchants and customers fund the surplus. Check how much cash is held by third parties or in trust and whether it is freely available."
+   }
+  ],
+  "composite_risk_score": 4.0,
+  "recommendation": "pass",
+  "short_thesis_or_pass": "Pass for now. The quantitative panel does not show classic manipulation: Beneish M-Score is below the -1.78 threshold every year, Altman is safe, gross margin and SG&A are stable, and accruals are negative. The two points that remain are a receivables book of EUR 685m that grew faster than revenue while management calls it transitory, and statutory cash flow about double net income after an OCF redefinition. Neither is an inconsistency strong enough to support a short on this evidence alone. Verify the receivable balances and the quality of cash before reconsidering."
+ },
+ "wdi_ratios": [
+  {
+   "fy_end": "2014-12-31",
+   "m_score": -2.2723767693,
+   "dso": 215.3458218531,
+   "cash_conversion": 1.1962957129
+  },
+  {
+   "fy_end": "2015-12-31",
+   "m_score": -2.3590124748,
+   "dso": 211.644067467,
+   "cash_conversion": 1.2498422669
+  },
+  {
+   "fy_end": "2016-12-31",
+   "m_score": -2.3205407629,
+   "dso": 210.3371782978,
+   "cash_conversion": 1.1034755519
+  },
+  {
+   "fy_end": "2017-12-31",
+   "m_score": -2.5826506955,
+   "dso": 174.3433454993,
+   "cash_conversion": 2.1695986817
+  },
+  {
+   "fy_end": "2018-12-31",
+   "m_score": -2.4477134125,
+   "dso": 188.6913500645,
+   "cash_conversion": 2.1577432355
+  }
+ ]
+}

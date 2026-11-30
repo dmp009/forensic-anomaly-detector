@@ -85,6 +85,8 @@ Choices where the textbook formula breaks, each flagged in the input so the mode
 - **Each signal alone.**
   - The M-Score caught SMCI (-1.76) and ELF (-1.62).
   - The pre-set LLM cutoff of 6 caught only Lovesac.
+  - The model recommended "pass" on all 20 companies, Wirecard included. It ranks risk well but never commits to a
+    short on this evidence, so the flag has to come from its score, not its verdict.
 - **Separation from later events.**
   - The composite score separates the groups completely: AUC 1.0. Every later-troubled company scored 2.5 or more,
     and every control 2.0 or less.
