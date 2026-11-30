@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/dmp009/forensic-anomaly-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/dmp009/forensic-anomaly-detector/actions/workflows/ci.yml)
 
-**Live demo:** coming soon
+**Live demo:** https://forensic-anomaly-detector.streamlit.app
 
 A short-seller's first pass, automated. Classic forensic ratios (Beneish M-Score, Altman Z, accruals, working-capital
 days) are computed on SEC data **as first reported**, then Claude reads each company's own MD&A and earnings releases
