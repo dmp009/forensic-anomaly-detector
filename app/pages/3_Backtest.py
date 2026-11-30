@@ -12,18 +12,17 @@ st.markdown(f"Total return from {s['window'][0]} to {s['window'][1]} against eac
             "Flag rules were fixed before any return was looked at.")
 st.plotly_chart(charts.excess_bars(df), width="stretch")
 
-rows = []
+cols = {}
 for rule, label in (("flag_quant", "Quant: M-Score > -1.78"), ("flag_llm", "LLM: composite >= 6"),
                     ("flag_screen", "Screen: either")):
     v = s["rules"][rule]
-    rows.append({"Rule": label, "Flagged": ", ".join(v["flagged"]),
-                 "Mean excess, flagged": v["mean_excess_flagged"], "Mean excess, others": v["mean_excess_not_flagged"],
-                 "Lagged sector by >25%": ", ".join(v["flagged_underperformed_by_25pct"]),
-                 "Precision vs later events": v["precision_vs_later_events"],
-                 "Recall vs later events": v["recall_vs_later_events"]})
-st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch", column_config={
-    c: st.column_config.NumberColumn(format="percent") for c in
-    ("Mean excess, flagged", "Mean excess, others", "Precision vs later events", "Recall vs later events")})
+    cols[label] = {"Flagged": ", ".join(v["flagged"]),
+                   "Mean excess return, flagged": f"{v['mean_excess_flagged']:+.1%}",
+                   "Mean excess return, others": f"{v['mean_excess_not_flagged']:+.1%}",
+                   "Flagged and lagged sector by >25%": ", ".join(v["flagged_underperformed_by_25pct"]),
+                   "Precision vs later events": f"{v['precision_vs_later_events']:.0%}",
+                   "Recall vs later events": f"{v['recall_vs_later_events']:.0%}"}
+st.dataframe(pd.DataFrame(cols), width="stretch")
 
 st.markdown("#### Exploratory: other LLM cutoffs (chosen after seeing the scores)")
 sens = pd.DataFrame([{"Cutoff": k, "Flagged": ", ".join(v["flagged"]), "Mean excess, flagged": v["mean_excess_flagged"],
