@@ -2,6 +2,7 @@
 # "search result"). Allegations are allegations unless an outcome says otherwise. Used only to label the backtest,
 # never shown to the model.
 SMCI:
+  - {date: "2020-08-25", type: sec_enforcement, by: SEC, description: "Settled charges of widespread accounting violations, including improper revenue recognition, FY2015-2017; late FY2017-2019 10-Ks filed 2019.", outcome: "$17.5M penalty, no admit or deny; CEO repaid compensation.", sources: ["https://www.sec.gov/news/press-release/2020-190"]}
   - {date: "2024-08-27", type: short_seller_report, by: Hindenburg Research, description: "Alleged accounting manipulation, related-party dealings and export-control issues.", outcome: "Special committee found no evidence of fraud and no restatement (2024-12-02); delinquent filings made 2025-02-25.", sources: ["https://ir.supermicro.com/news/news-details/2024/Supermicro-Announces-Completion-of-Review-by-Independent-Special-Committee/default.aspx"]}
   - {date: "2024-10-30", type: auditor_resignation, by: Ernst & Young, description: "EY resigned as auditor, citing concerns about governance and transparency.", outcome: "BDO appointed; see above.", sources: ["https://fortune.com/2025/02/25/super-micro-computer-stock-reports-nvidia-ey-financial/"]}
 CVNA:

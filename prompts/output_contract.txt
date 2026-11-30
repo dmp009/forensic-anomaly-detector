@@ -1,0 +1,18 @@
+Output contract (added by this project so the answer can be checked in code; the analysis instructions above are
+unchanged):
+- Use only the two inputs supplied. Treat the screen date in the heading as today: do not use anything you may know
+  about the company after that date.
+- Return one JSON object and nothing else:
+  {"gaps": [{"gap_id": "G1",
+             "metric_trend": "...",
+             "contradictory_management_claim": {"quote": "...", "context": "...", "source": "...", "date": "YYYY-MM-DD",
+                                                "ref": "D2.P7"},
+             "severity_score": 1.0,
+             "fraud_pattern_match": "...",
+             "recommended_diligence_step": "..."}],
+   "composite_risk_score": 1.0,
+   "recommendation": "short" or "pass",
+   "short_thesis_or_pass": "..."}
+- "quote" is copied character for character from the paragraph named in "ref", fewer than 15 words. "context" is one
+  sentence in your words on what surrounds it. "source" and "date" are that document's source line and filing date.
+- An empty "gaps" list is a valid answer when nothing is an actual inconsistency.
