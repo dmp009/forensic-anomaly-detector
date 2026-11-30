@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fsad"
+version = "0.1.0"
+description = "Forensic accounting screen: Beneish, Altman and accruals on first-reported SEC data, read against MD&A by an LLM."
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2", "numpy", "pyyaml", "requests", "beautifulsoup4", "lxml", "yfinance", "plotly", "streamlit>=1.50"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+llm = ["anthropic"]
+
+[tool.setuptools.packages.find]
+include = ["fsad*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/*.py" = ["E402"]
+"app/pages/*.py" = ["E402"]
+"tests/*.py" = ["C408"]
